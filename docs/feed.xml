@@ -7,6 +7,13 @@
   <description>Daily scan of remote and Dubai-workable tech jobs from public job boards.</description>
   <language>en</language>
   <item>
+    <title>Job scan 2027-01-01</title>
+    <link>https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2027-01-01.md</link>
+    <guid isPermaLink="true">https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2027-01-01.md</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0400</pubDate>
+    <description>193 relevant postings, 2 new that day.</description>
+  </item>
+  <item>
     <title>Job scan 2026-12-31</title>
     <link>https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2026-12-31.md</link>
     <guid isPermaLink="true">https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2026-12-31.md</guid>
@@ -138,13 +145,6 @@
     <guid isPermaLink="true">https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2026-12-08.md</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0400</pubDate>
     <description>236 relevant postings, 15 new that day.</description>
-  </item>
-  <item>
-    <title>Job scan 2026-12-07</title>
-    <link>https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2026-12-07.md</link>
-    <guid isPermaLink="true">https://github.com/aminafara123/uae-remote-jobs-daily/blob/main/reports/2026-12-07.md</guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0400</pubDate>
-    <description>223 relevant postings, 6 new that day.</description>
   </item>
 </channel>
 </rss>
