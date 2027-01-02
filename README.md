@@ -12,7 +12,7 @@ Each morning (at a randomized time between 08:00 and 12:00 UAE) the pipeline pub
 
 Reports go back to 2026-09-16. The publish runs unattended on a scheduled task. A few days were missed when my PC slept through the publish window, and I backfilled most of them by hand.
 
-<!-- CHECKED -->Last automated check: 2027-01-01 10:52 UAE<!-- /CHECKED -->
+<!-- CHECKED -->Last automated check: 2027-01-02 09:28 UAE<!-- /CHECKED -->
 
 ## Why this exists
 
@@ -27,7 +27,7 @@ Each daily file lists the postings that passed three gates that day: lane keywor
 <!-- INDEX -->
 | Date | Relevant postings | New that day | Link |
 |---|---|---|---|
-| 2027-01-01 | 193 | 2 | [report](reports/2027-01-01.md) |
+| 2027-01-01 | 189 | 1 | [report](reports/2027-01-01.md) |
 | 2026-12-31 | 193 | 1 | [report](reports/2026-12-31.md) |
 | 2026-12-30 | 197 | 0 | [report](reports/2026-12-30.md) |
 | 2026-12-29 | 203 | 8 | [report](reports/2026-12-29.md) |
